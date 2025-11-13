@@ -1,0 +1,157 @@
+/* Fondo general y tipografía */
+body {
+  margin: 0;
+  padding: 2rem;
+  font-family: 'Inter', sans-serif;
+  background-color: #9A897B;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Título principal */
+.page-title {
+  color: rgb(10, 9, 9);
+  font-size: 50px;
+  font-weight: 600;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+/* Contenedor del menú de tarjetas */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Tarjetas */
+.card {
+  background-color: #D8CCBF;
+  color: #333;
+  border-radius: 30px;
+  padding: 2rem;
+  height: auto;
+  width: 500px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #000;
+}
+
+.card p {
+  font-size: 24px;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+/* Botón */
+.btn {
+  display: inline-block;
+  padding: 18px 36px;
+  background-color: #bea794;
+  color: white;
+  border: 2px solid white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 18px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #a3846c;
+  transform: scale(1.05);
+}
+
+.actions button {
+  padding: 12px 18px;
+  border: 2px solid white;
+  border-radius: 6px;
+  background: #bea794;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.actions button:hover {
+  background: #a3846c;
+  transform: scale(1.05);
+}
+
+/* --------- Responsive para tablets --------- */
+@media screen and (max-width: 768px) {
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+    padding: 1.5rem;
+  }
+
+  .card h2 {
+    font-size: 24px;
+  }
+
+  .card p {
+    font-size: 20px;
+  }
+
+  .btn {
+    font-size: 16px;
+    padding: 16px 28px;
+  }
+
+  .page-title {
+    font-size: 36px;
+  }
+}
+
+/* --------- Responsive para móviles pequeños --------- */
+@media screen and (max-width: 480px) {
+  body {
+    padding: 1rem;
+  }
+
+  .card {
+    padding: 1.2rem;
+  }
+
+  .card h2 {
+    font-size: 20px;
+  }
+
+  .card p {
+    font-size: 18px;
+  }
+
+  .btn {
+    font-size: 15px;
+    padding: 14px 24px;
+  }
+
+  .page-title {
+    font-size: 28px;
+  }
+}
